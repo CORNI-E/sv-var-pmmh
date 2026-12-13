@@ -59,11 +59,11 @@ En cas d'échec de `requirements.txt` (versions figées, Python 3.14), utiliser 
 ## Reproduction
 
 Commandes à lancer depuis la racine. Les runs PMMH sur données réelles sont longs (20 à 30 min par run) ; leurs sorties
-`.pkl` sont jointes à la release [`v1.0`](https://github.com/CORNI-E/sv-var-pmmh/releases/tag/v1.0) :
+`.pkl` sont fournies dans [`runs/`](runs/) :
 
 ```bash
-unzip -o hmmsmc_pmmh_runs_SP500.zip -d src/svvar/inference/results/
-unzip -o hmmsmc_pmmh_runs_SP500_adaptive.zip -d src/svvar/inference/results/
+unzip -o runs/pmmh_runs_SP500.zip -d src/svvar/inference/results/
+unzip -o runs/pmmh_runs_SP500_adaptive.zip -d src/svvar/inference/results/
 ```
 
 | Figures | Commande | Prérequis |
@@ -94,6 +94,7 @@ src/svvar/risk/        données, GARCH(1,1), VaR du modèle SV, tests de Kupiec 
 src/svvar/*/experiments/  scripts des expériences et des figures
 tests/                 tests pytest
 data/                  séries de prix en cache
+runs/                  sorties des runs PMMH sur le S&P 500 (.pkl zippés)
 slides/                présentation (Beamer)
 notebooks/             récapitulatif des résultats
 ```
